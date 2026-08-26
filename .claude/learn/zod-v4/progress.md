@@ -7,11 +7,18 @@
 
 ## 各課狀態
 
-（尚未排課。下一步跑 `/teach-me plan` 產出 10 課計畫，這張表會一次填滿。）
-
 | 課 | slug | 狀態 | 補課後 | 最後考試 | next-review | 速查表 | 備註 |
 |---|---|---|---|---|---|---|---|
-| — | — | — | — | — | — | — | 等 plan.md |
+| 1 | schema-basics | 未開始 | — | — | — | — | — |
+| 2 | type-inference | 未開始 | — | — | — | — | — |
+| 3 | optional-nullable-default | 未開始 | — | — | — | — | — |
+| 4 | shape-api | 未開始 | — | — | — | — | — |
+| 5 | error-issues | 未開始 | — | — | — | — | — |
+| 6 | input-output | 未開始 | — | — | — | — | — |
+| 7 | coerce | 未開始 | — | — | — | — | — |
+| 8 | transform-pipe-refine | 未開始 | — | — | — | — | — |
+| 9 | schema-reuse | 未開始 | — | — | — | — | — |
+| 10 | env-api-integration | 未開始 | — | — | — | — | — |
 
 ## 洞見
 
