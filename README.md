@@ -5,6 +5,7 @@
 ## 目前主題
 
 - [zod-v4](.claude/learn/zod-v4/) — Zod v4 學習階梯與進度
+- [browser-event-listeners](.claude/learn/browser-event-listeners/) — 瀏覽器事件監聽與 passive 學習階梯與進度
 
 ## 怎麼用
 
