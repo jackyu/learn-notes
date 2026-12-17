@@ -6,6 +6,7 @@
 
 - [zod-v4](.claude/learn/zod-v4/) — Zod v4 學習階梯與進度
 - [browser-event-listeners](.claude/learn/browser-event-listeners/) — 瀏覽器事件監聽與 passive 學習階梯與進度
+- [biz-decode](.claude/learn/biz-decode/) — 商業解碼課程：課程地圖、進度與練習公司筆記（用 /biz-1-1-strategy 等 skill 帶學）
 
 ## 怎麼用
 
